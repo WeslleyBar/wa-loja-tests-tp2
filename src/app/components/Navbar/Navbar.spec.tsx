@@ -6,7 +6,7 @@ describe("Navbar", () => {
     render(<Navbar />);
 
     expect(
-      screen.getByRole("link", { name: /vitrine wa/i })
+      screen.getByRole("link", { name: /wb - vitrine wa/i })
     ).toBeInTheDocument();
   });
 
